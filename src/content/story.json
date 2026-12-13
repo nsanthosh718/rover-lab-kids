@@ -1,0 +1,96 @@
+{
+  "start": "ch1",
+  "chapters": {
+    "ch1": {
+      "number": 1,
+      "title": "The Hum Under the Dust",
+      "beats": [
+        "Mars Base Kepler is silent at four in the morning. Everyone is asleep except you and {rover}, the small rover you built from spare parts in the Lab. Then the speaker on your desk crackles. A sound fills the room: hum... hum... click. It repeats every eleven seconds, exactly. Machines do not hum on their own. Something out there is sending a signal.",
+        "Dr. Okafor, the chief scientist, shuffles in wearing one sock. She listens, and her sleepy eyes go wide. \"That's not ours,\" she whispers. \"No human equipment uses that pattern.\" She taps the glowing map. The signal is coming from Tharsis Ridge, twelve kilometers past the base perimeter. \"Too far for anyone on foot,\" she says. Then, slowly, she turns and looks at {rover}.",
+        "At sunrise the airlock hisses open. {rover} rolls out onto rust-red ground, its wheels crunching through frost that will vanish within the hour. You steer from the Lab, watching through its camera. Dust devils twist across the plain like tiny tornadoes. \"Battery at ninety percent,\" you report. \"Signal getting stronger.\" Hum... hum... click. Eleven seconds. Every single time.",
+        "Halfway to the ridge, the ground changes. The red dust gives way to dark, glassy rock. Then {rover}'s front wheel spins in empty air. You slam the brakes just in time. A crack in the ground, narrow but very deep, cuts straight across the path. A rover that falls in there will never climb out. You will need to find another way across.",
+        "You spot a narrow bridge of solid rock and guide {rover} over it, one careful wheel at a time. On the far side, the signal is so loud the speaker buzzes. Then you see it: a smooth metal disk half-buried in the dust, no bigger than a dinner plate. Strange symbols circle its edge. When {rover}'s shadow touches it, the symbols glow blue.",
+        "The disk shoots two beams of light across the ridge. One beam points down into Echo Canyon, a deep gorge where every sound bounces back three times. The other points at a dark hole in the cliff: the mouth of an ancient lava tube, a cave no one has ever explored. Then the disk goes dark. \"Your call, Engineer,\" says Dr. Okafor. \"Which way?\""
+      ],
+      "missions": [
+        "Power up {rover}'s systems so it's ready when the signal returns.",
+        "Charge {rover}'s battery for the long drive to Tharsis Ridge.",
+        "Sharpen {rover}'s sensors to find a safe way past the crack."
+      ],
+      "dinner": [
+        "What do you think is making the strange signal on Mars?",
+        "If you were Dr. Okafor, would you send a rover or wait for people? Why?",
+        "Canyon or cave: which did you pick, and what made you choose it?"
+      ],
+      "checks": [
+        { "id": "c1-1", "subject": "reading", "skill": "inference", "difficulty": 4, "prompt": "Why does Dr. Okafor look at {rover} after saying the signal is \"too far for anyone on foot\"?", "choices": ["She is worried {rover} is broken", "She thinks {rover} could go instead of people", "She wants {rover} to stay at the base", "She is looking for her other sock"], "answer": 1, "why": "Right after she says people can't walk that far, she looks at the rover. The clue is that a rover could make the trip." },
+        { "id": "c1-2", "subject": "reading", "skill": "vocab-in-context", "difficulty": 5, "prompt": "The signal is \"twelve kilometers past the base perimeter.\" What does perimeter most likely mean?", "choices": ["The outer edge or boundary", "The main computer", "The oldest building", "The landing pad"], "answer": 0, "why": "\"Past the perimeter\" and \"too far on foot\" tell you it's outside the base's outer edge." },
+        { "id": "c1-3", "subject": "reading", "skill": "main-idea", "difficulty": 4, "prompt": "What is this chapter mostly about?", "choices": ["How Dr. Okafor became a scientist", "A rover setting out to find the source of a mysterious signal", "Why dust devils form on Mars", "How to build a rover from spare parts"], "answer": 1, "why": "Every part of the chapter follows the signal: hearing it, sending {rover}, crossing the crack and finding the disk." }
+      ],
+      "choice": {
+        "prompt": "Where should {rover} go next?",
+        "options": [
+          { "id": "canyon", "label": "Echo Canyon", "blurb": "A deep gorge where every sound bounces back three times.", "next": "ch2-canyon" },
+          { "id": "cave", "label": "The Lava Tube", "blurb": "A dark cave no one has ever explored.", "next": "ch2-cave" }
+        ]
+      },
+      "patch": "patch-signal"
+    },
+    "ch2-canyon": {
+      "number": 2,
+      "title": "Echo Canyon",
+      "beats": [
+        "{rover} edges up to the canyon rim. Below, the walls drop away in stripes of red, orange and gold, layer after layer, like a giant slice of cake. \"Each stripe is a different time in Mars history,\" Dr. Okafor says. \"The bottom layers are billions of years old.\" Far below, something glints. You send a test ping. It comes back three times: ping... ping... ping.",
+        "The path down is a narrow ledge, barely wider than {rover}. Loose pebbles skitter off the edge and fall for a long time before they click against the bottom. You drive slowly, keeping the right wheels pressed against the wall. Your hands are sweaty on the controls. \"Steady,\" you whisper, mostly to yourself.",
+        "A low moan rises from the canyon. It is the wind, rushing between the walls. The sound echoes and grows until the speaker rattles. Then, hidden inside the echo, you hear it: hum... hum... click. But the pattern has changed. Eleven seconds, then nine, then seven. The signal is speeding up, as if it knows {rover} is coming.",
+        "At the bottom, the glint turns out to be a second disk, wedged between two boulders. This one is cracked. Half of its symbols flicker; the other half are dark. Next to it, pressed into the dust, are tracks. They are not rover tracks. They are rows of tiny, evenly spaced dots, as if something with many small legs walked here. Not long ago.",
+        "You zoom the camera along the tracks. They lead to a doorway carved into the canyon wall, perfectly rectangular, far too precise to be natural. Above it, the same symbols from the disks are cut into the rock. Dr. Okafor goes very quiet. \"Engineer,\" she says at last, \"I think someone built this. And I don't think it was us.\"",
+        "{rover}'s battery warning blinks: twenty percent. Not enough to explore inside and make it home. You park {rover} in a patch of sunlight so its panels can recharge overnight. As the sun sets, you take one last look through the camera. Deep in the dark doorway, two small blue lights blink on. Then they blink again. They are looking back."
+      ],
+      "missions": [
+        "Tune {rover}'s brakes for the steep canyon ledge.",
+        "Calibrate {rover}'s microphones to pick the signal out of the echoes.",
+        "Boost {rover}'s battery for the doorway in the wall."
+      ],
+      "dinner": [
+        "How can rock layers tell scientists about the past?",
+        "Why do you think the signal sped up as the rover got closer?",
+        "Who or what do you think is behind the doorway?"
+      ],
+      "checks": [
+        { "id": "c2a-1", "subject": "reading", "skill": "inference", "difficulty": 5, "prompt": "Why does the signal speeding up make the story feel more tense?", "choices": ["It means the radio is broken", "It seems like the signal is reacting to {rover} getting closer", "It means the wind has stopped", "It tells you the battery is full"], "answer": 1, "why": "The story says \"as if it knows {rover} is coming.\" Something reacting to you is exciting and a little scary." },
+        { "id": "c2a-2", "subject": "reading", "skill": "vocab-in-context", "difficulty": 6, "prompt": "The doorway was \"far too precise to be natural.\" Precise means:", "choices": ["Very old and crumbly", "Exact and carefully made", "Hidden and hard to find", "Huge and heavy"], "answer": 1, "why": "Perfectly rectangular shapes don't happen by accident. Precise means exact, which is why it looked built." },
+        { "id": "c2a-3", "subject": "reading", "skill": "detail", "difficulty": 4, "prompt": "Why does the Engineer park {rover} in sunlight?", "choices": ["So its panels can recharge", "So it can hide from the lights", "So Dr. Okafor can see it", "So the frost will melt"], "answer": 0, "why": "The battery was at twenty percent, and sunlight recharges {rover}'s panels overnight." }
+      ],
+      "patch": "patch-explorer"
+    },
+    "ch2-cave": {
+      "number": 2,
+      "title": "The Lava Tube",
+      "beats": [
+        "The mouth of the lava tube is wide enough to swallow a bus. {rover} rolls forward, and the camera goes dark as it passes from bright sunlight into shadow. You switch on the headlights. The tunnel walls are smooth and ribbed, like the inside of a giant snake. \"Lava carved this long ago,\" Dr. Okafor says. \"Rivers of melted rock, flowing underground.\"",
+        "Inside, the air is perfectly still. No wind, no dust devils, no sound except {rover}'s wheels. The temperature drops so fast that frost creeps across the camera lens. Then, deep in the tunnel, you hear the signal, closer than ever: hum... hum... click. It echoes off the walls until it seems to come from everywhere at once.",
+        "The tunnel splits into three passages. The echoes are so confusing that you cannot tell where the signal is coming from. So you stop and think. A sound gets louder as you get closer to it. You drive {rover} ten meters into each passage, measure the volume, and back out. Left: quiet. Middle: quieter. Right: loud. You turn right.",
+        "The right passage opens into an enormous cavern. {rover}'s headlights sweep across the ceiling and freeze. The ceiling is covered in crystals, thousands of them, each glowing faintly blue. They pulse together, dim and bright, dim and bright, in perfect time with the signal. \"They're not just glowing,\" Dr. Okafor breathes. \"They're transmitting.\"",
+        "In the center of the cavern stands a stone table, perfectly round. On it rests a second disk, just like the first. But this one is cracked down the middle, and its symbols flicker weakly. Scattered around the table are tiny metal pieces: gears, springs, a bent wire. It looks like someone was trying to fix the disk and left in a hurry.",
+        "{rover}'s battery warning blinks: twenty percent. You must turn back now or risk being stuck in the dark. As {rover} reverses toward the tunnel, its headlights sweep across the cavern wall one last time. There is something there that was not there before: a small handprint of glowing blue dust. It has four fingers. And it is still glowing."
+      ],
+      "missions": [
+        "Brighten {rover}'s headlights for the dark tunnel.",
+        "Upgrade {rover}'s sound sensors to follow the echoes.",
+        "Boost {rover}'s battery to get home from the cavern."
+      ],
+      "dinner": [
+        "How could a river of lava make a tunnel?",
+        "How did you figure out which passage to take? Is there another way you could test it?",
+        "Who do you think left the handprint?"
+      ],
+      "checks": [
+        { "id": "c2b-1", "subject": "reading", "skill": "inference", "difficulty": 5, "prompt": "How did the Engineer decide which passage to take?", "choices": ["By guessing", "By testing which passage made the signal loudest", "By following the crystals", "By asking Dr. Okafor to choose"], "answer": 1, "why": "The Engineer used the idea that sounds get louder as you get closer, then tested each passage. That's a real experiment!" },
+        { "id": "c2b-2", "subject": "reading", "skill": "vocab-in-context", "difficulty": 5, "prompt": "The crystals \"pulse together, dim and bright.\" Here, pulse means:", "choices": ["Beat like a heart in a steady rhythm", "Break into pieces", "Float in the air", "Change color to red"], "answer": 0, "why": "\"Dim and bright, dim and bright, in perfect time\" describes a steady rhythm, like a heartbeat." },
+        { "id": "c2b-3", "subject": "reading", "skill": "inference", "difficulty": 6, "prompt": "Why does the scene suggest someone left the cavern in a hurry?", "choices": ["The crystals were turned off", "Tools and parts were left scattered beside an unfinished repair", "The table was knocked over", "The tunnel was blocked"], "answer": 1, "why": "Someone careful wouldn't leave gears and springs lying around next to a broken disk. Leaving mid-repair suggests rushing." }
+      ],
+      "patch": "patch-explorer"
+    }
+  }
+}

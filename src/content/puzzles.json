@@ -1,0 +1,20 @@
+{
+  "levels": [
+    { "id": "b1", "title": "First Drive", "goal": "Drive {rover} to the beacon.", "facing": "E", "maxCommands": 6,
+      "grid": [".....", "R...G", "....."] },
+    { "id": "b2", "title": "Turn Ahead", "goal": "The beacon is up the hill. You'll need a turn.", "facing": "E", "maxCommands": 8,
+      "grid": ["....G", ".....", "R...."] },
+    { "id": "b3", "title": "Rock Wall", "goal": "Steer around the rocks to reach the beacon.", "facing": "E", "maxCommands": 11,
+      "grid": ["..#..", "R.#.G", "....."] },
+    { "id": "b4", "title": "Bug Hunt", "goal": "This program has ONE bug. Find it and fix it!", "facing": "E", "maxCommands": 10,
+      "grid": ["....G", ".##.#", "R...."], "starter": ["F", "F", "F", "R", "F", "F", "R", "F"] },
+    { "id": "b5", "title": "The Long Way", "goal": "A wall of rock is in the way. Find a path around it.", "facing": "W", "maxCommands": 13,
+      "grid": ["G.#..", "..#..", "..#.R", "....."] },
+    { "id": "b6", "title": "Crater Pocket", "goal": "The beacon sits in a pocket of rocks. This program almost works. Fix the bug!", "facing": "S", "maxCommands": 8,
+      "grid": [".....", ".#.#.", "R#G#.", "....."], "starter": ["F", "L", "F", "F", "F", "L", "F"] },
+    { "id": "b7", "title": "Exact Fuel", "goal": "Only enough fuel for 12 commands. Plan before you drive!", "facing": "S", "maxCommands": 12,
+      "grid": ["R.#....", "..#.##.", "..#..#G", "......."] },
+    { "id": "b8", "title": "Ridge Maze", "goal": "Find the way through the ridge maze.", "facing": "E", "maxCommands": 20,
+      "grid": [".#...#G", ".#.#.#.", "...#...", "##.###.", "R....#."] }
+  ]
+}
