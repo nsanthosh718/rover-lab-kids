@@ -128,4 +128,4 @@ In the story, the rover gets a companion **scout drone** that flies ahead to map
 - Resolved: he loves reading and LEGO, and is unsure about robotics itself. The story core is a LEGO-style rover told through chapters he reads. Treat robotics as something to test, not assume: if he does not engage with the physical builds after 3 weeks, drop the programmable kit idea and keep the brick-building and reading tracks.
 - Resolved: daily device is an iPad. Weakest SCAT sections are unknown, so subjects are split evenly for now. The story world is Mars.
 - Resolved: the drone is added as a staged track (2c): paper experiments, then a guarded mini drone, then a programmable drone. It has no flying LEGO and no from-scratch build.
-- Open: is there a safe indoor space for Stage 1 flying (a clear room, about 3 × 3 m)?
+- Resolved: a room is available for indoor flying (Stages 1-2). Keep it clear of fragile items and people while flying, and keep prop guards on.
