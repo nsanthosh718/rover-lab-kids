@@ -25,6 +25,7 @@ export interface ChoiceOption {
   id: string;
   label: string;
   blurb: string;
+  icon?: string;
   next: string;
 }
 
@@ -36,6 +37,8 @@ export interface Chapter {
   dinner: string[];
   checks: Item[];
   choice?: { prompt: string; options: ChoiceOption[] };
+  /** chapter that follows when there is no choice point */
+  next?: string;
   patch?: PartId;
 }
 
@@ -69,7 +72,9 @@ export type PartId =
   | 'drill'
   | 'scanner'
   | 'patch-signal'
-  | 'patch-explorer';
+  | 'patch-explorer'
+  | 'drone'
+  | 'patch-engineer';
 
 export interface Streak {
   count: number;

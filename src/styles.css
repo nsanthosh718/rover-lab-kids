@@ -66,6 +66,9 @@ h2 { font-size: 1.6rem; }
 .blink { animation: blink 1.6s steps(2) infinite; }
 .beacon-light { animation: blink .9s steps(2) infinite; }
 .scan { animation: pulse 2s ease-in-out infinite; }
+.drone-hover { animation: hover 1.8s ease-in-out infinite; }
+.rotor { animation: pulse .25s linear infinite; }
+@keyframes hover { 50% { transform: translate(3px, -5px); } }
 .eye-glint { animation: glint 4s ease-in-out infinite; }
 .part-pop { animation: pop .8s cubic-bezier(.2,1.6,.4,1) both; transform-box: fill-box; transform-origin: center; }
 @keyframes bob { 50% { transform: translateY(-4px); } }

@@ -14,7 +14,7 @@ This repository holds **Milestone 1 (Skeleton)** of the build spec: an installab
 | Rover screen: name, color, LEGO-style rover, parts appear visually, idle and happy animations | ✅ |
 | 50 hand-written items (17 math, 17 verbal, 16 reading) | ✅ `src/content/items.json` |
 | Streak with flame, plus 2 freeze tokens per week | ✅ |
-| Story: Chapter 1 + a choice point + two Chapter 2 branches (canyon / lava tube), with 3 mission checks each | ✅ `src/content/story.json` |
+| Story: Mars Season 1, 8 chapters on every path (two choice points), 3 mission checks each | ✅ `src/content/story.json` |
 | Local storage (IndexedDB) with JSON export/import | ✅ parent area |
 | Parent check-in card after each session (today's explain-back + a dinner question) | ✅ |
 | PIN-protected parent area (7-day table, subject bars, explain-backs, settings, data) | ✅ basic (full dashboard is M6) |
@@ -27,7 +27,20 @@ This repository holds **Milestone 1 (Skeleton)** of the build spec: an installab
 - **Rewards**: one rover part per completed session (10 parts), plus a patch for each chapter's mission checks. The weekly boss and the 1-in-5 surprise discovery come in **M5**.
 
 ## Story pacing
-Each chapter has 6 beats (about 350–375 words in total). A session reads **2 beats**: one in the briefing and one as the cliffhanger at the end. A chapter therefore lasts 3 sessions, and mission checks plus the choice point appear at the end of the 3rd. With Chapter 1 and one Chapter 2 branch, **the written story covers 6 sessions**. After that, the briefing says new transmissions are coming and practice continues normally. More chapters are the most important content for M5, ideally before the pilot's second week.
+**Mars Season 1** has 8 chapters on every path. A session reads **2 beats**: one in the briefing and one as the cliffhanger. Each chapter has 6 beats (353–403 words), so a chapter lasts 3 sessions, and **the season lasts 24 sessions, about 3½ weeks of daily use**. Mission checks come at the end of every chapter.
+
+| # | Chapter | Notes |
+|---|---|---|
+| 1 | The Hum Under the Dust | choice: Echo Canyon or the Lava Tube |
+| 2 | Echo Canyon / The Lava Tube | two branches |
+| 3 | Night Visitor | meets Skitter; prime-number "conversation" |
+| 4 | The Scout | Dart the scout drone joins (earns the drone part); choice: Narrow Pass or Dune Sea |
+| 5 | The Narrow Pass / The Dune Sea | two branches |
+| 6 | The Builders' Workshop | the signal was a call for help; weight-limit math |
+| 7 | Countdown at the Spire | harness design, cracked control crystal |
+| 8 | The Great Disk | battery math; earns Skitter's Engineer Badge; Season 2 hook (Phobos) |
+
+Branches rejoin after each choice, so the choice changes the chapter he reads but not the season's length. Two mission checks (chapters 6 and 8) are word problems, so they count toward math. If a saved game ran out of story, it continues automatically when new chapters ship.
 
 ## Running it
 
@@ -49,7 +62,7 @@ Notes for iPad:
 ## Editing content
 All content is plain JSON, validated at startup and by `npm test`:
 - `src/content/items.json`: practice items. Fields: `id`, `subject` (`math` | `verbal` | `reading`), `skill`, `difficulty` (1–10), `prompt`, `choices`, `answer` (0-based index), `why` (the reasoning shown after a miss). Optional fields: `format: "compare"` with `columnA`/`columnB` for quantitative comparisons, `format: "analogy"`, and `passageId` for reading items.
-- `src/content/story.json`: chapters, each with an even number of `beats`, one `missions` and one `dinner` entry per session, 2–3 `checks`, and an optional `choice`. Use `{rover}` wherever the rover's name should go.
+- `src/content/story.json`: chapters, each with an even number of `beats`, one `missions` and one `dinner` entry per session, 2–3 `checks`, and either a `choice` (options point to the next chapter ids) or a `next` chapter id. `patch` names the reward part for finishing the chapter's checks. Use `{rover}` wherever the rover's name should go.
 - `src/content/puzzles.json`: grid levels (`R` rover, `G` beacon, `#` rock, `.` ground). An optional `starter` program makes a "fix the bug" level. The tests check that every level is solvable within `maxCommands` and that each starter program is broken but fixable with one change.
 
 Parents can also add items without rebuilding: *Parent area → Add practice items (JSON)* takes an array of items in the same format.

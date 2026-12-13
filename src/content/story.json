@@ -23,15 +23,69 @@
         "Canyon or cave: which did you pick, and what made you choose it?"
       ],
       "checks": [
-        { "id": "c1-1", "subject": "reading", "skill": "inference", "difficulty": 4, "prompt": "Why does Dr. Okafor look at {rover} after saying the signal is \"too far for anyone on foot\"?", "choices": ["She is worried {rover} is broken", "She thinks {rover} could go instead of people", "She wants {rover} to stay at the base", "She is looking for her other sock"], "answer": 1, "why": "Right after she says people can't walk that far, she looks at the rover. The clue is that a rover could make the trip." },
-        { "id": "c1-2", "subject": "reading", "skill": "vocab-in-context", "difficulty": 5, "prompt": "The signal is \"twelve kilometers past the base perimeter.\" What does perimeter most likely mean?", "choices": ["The outer edge or boundary", "The main computer", "The oldest building", "The landing pad"], "answer": 0, "why": "\"Past the perimeter\" and \"too far on foot\" tell you it's outside the base's outer edge." },
-        { "id": "c1-3", "subject": "reading", "skill": "main-idea", "difficulty": 4, "prompt": "What is this chapter mostly about?", "choices": ["How Dr. Okafor became a scientist", "A rover setting out to find the source of a mysterious signal", "Why dust devils form on Mars", "How to build a rover from spare parts"], "answer": 1, "why": "Every part of the chapter follows the signal: hearing it, sending {rover}, crossing the crack and finding the disk." }
+        {
+          "id": "c1-1",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 4,
+          "prompt": "Why does Dr. Okafor look at {rover} after saying the signal is \"too far for anyone on foot\"?",
+          "choices": [
+            "She is worried {rover} is broken",
+            "She thinks {rover} could go instead of people",
+            "She wants {rover} to stay at the base",
+            "She is looking for her other sock"
+          ],
+          "answer": 1,
+          "why": "Right after she says people can't walk that far, she looks at the rover. The clue is that a rover could make the trip."
+        },
+        {
+          "id": "c1-2",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 5,
+          "prompt": "The signal is \"twelve kilometers past the base perimeter.\" What does perimeter most likely mean?",
+          "choices": [
+            "The outer edge or boundary",
+            "The main computer",
+            "The oldest building",
+            "The landing pad"
+          ],
+          "answer": 0,
+          "why": "\"Past the perimeter\" and \"too far on foot\" tell you it's outside the base's outer edge."
+        },
+        {
+          "id": "c1-3",
+          "subject": "reading",
+          "skill": "main-idea",
+          "difficulty": 4,
+          "prompt": "What is this chapter mostly about?",
+          "choices": [
+            "How Dr. Okafor became a scientist",
+            "A rover setting out to find the source of a mysterious signal",
+            "Why dust devils form on Mars",
+            "How to build a rover from spare parts"
+          ],
+          "answer": 1,
+          "why": "Every part of the chapter follows the signal: hearing it, sending {rover}, crossing the crack and finding the disk."
+        }
       ],
       "choice": {
         "prompt": "Where should {rover} go next?",
         "options": [
-          { "id": "canyon", "label": "Echo Canyon", "blurb": "A deep gorge where every sound bounces back three times.", "next": "ch2-canyon" },
-          { "id": "cave", "label": "The Lava Tube", "blurb": "A dark cave no one has ever explored.", "next": "ch2-cave" }
+          {
+            "id": "canyon",
+            "label": "Echo Canyon",
+            "blurb": "A deep gorge where every sound bounces back three times.",
+            "next": "ch2-canyon",
+            "icon": "🏞️"
+          },
+          {
+            "id": "cave",
+            "label": "The Lava Tube",
+            "blurb": "A dark cave no one has ever explored.",
+            "next": "ch2-cave",
+            "icon": "🕳️"
+          }
         ]
       },
       "patch": "patch-signal"
@@ -58,11 +112,54 @@
         "Who or what do you think is behind the doorway?"
       ],
       "checks": [
-        { "id": "c2a-1", "subject": "reading", "skill": "inference", "difficulty": 5, "prompt": "Why does the signal speeding up make the story feel more tense?", "choices": ["It means the radio is broken", "It seems like the signal is reacting to {rover} getting closer", "It means the wind has stopped", "It tells you the battery is full"], "answer": 1, "why": "The story says \"as if it knows {rover} is coming.\" Something reacting to you is exciting and a little scary." },
-        { "id": "c2a-2", "subject": "reading", "skill": "vocab-in-context", "difficulty": 6, "prompt": "The doorway was \"far too precise to be natural.\" Precise means:", "choices": ["Very old and crumbly", "Exact and carefully made", "Hidden and hard to find", "Huge and heavy"], "answer": 1, "why": "Perfectly rectangular shapes don't happen by accident. Precise means exact, which is why it looked built." },
-        { "id": "c2a-3", "subject": "reading", "skill": "detail", "difficulty": 4, "prompt": "Why does the Engineer park {rover} in sunlight?", "choices": ["So its panels can recharge", "So it can hide from the lights", "So Dr. Okafor can see it", "So the frost will melt"], "answer": 0, "why": "The battery was at twenty percent, and sunlight recharges {rover}'s panels overnight." }
+        {
+          "id": "c2a-1",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 5,
+          "prompt": "Why does the signal speeding up make the story feel more tense?",
+          "choices": [
+            "It means the radio is broken",
+            "It seems like the signal is reacting to {rover} getting closer",
+            "It means the wind has stopped",
+            "It tells you the battery is full"
+          ],
+          "answer": 1,
+          "why": "The story says \"as if it knows {rover} is coming.\" Something reacting to you is exciting and a little scary."
+        },
+        {
+          "id": "c2a-2",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 6,
+          "prompt": "The doorway was \"far too precise to be natural.\" Precise means:",
+          "choices": [
+            "Very old and crumbly",
+            "Exact and carefully made",
+            "Hidden and hard to find",
+            "Huge and heavy"
+          ],
+          "answer": 1,
+          "why": "Perfectly rectangular shapes don't happen by accident. Precise means exact, which is why it looked built."
+        },
+        {
+          "id": "c2a-3",
+          "subject": "reading",
+          "skill": "detail",
+          "difficulty": 4,
+          "prompt": "Why does the Engineer park {rover} in sunlight?",
+          "choices": [
+            "So its panels can recharge",
+            "So it can hide from the lights",
+            "So Dr. Okafor can see it",
+            "So the frost will melt"
+          ],
+          "answer": 0,
+          "why": "The battery was at twenty percent, and sunlight recharges {rover}'s panels overnight."
+        }
       ],
-      "patch": "patch-explorer"
+      "patch": "patch-explorer",
+      "next": "ch3"
     },
     "ch2-cave": {
       "number": 2,
@@ -86,11 +183,563 @@
         "Who do you think left the handprint?"
       ],
       "checks": [
-        { "id": "c2b-1", "subject": "reading", "skill": "inference", "difficulty": 5, "prompt": "How did the Engineer decide which passage to take?", "choices": ["By guessing", "By testing which passage made the signal loudest", "By following the crystals", "By asking Dr. Okafor to choose"], "answer": 1, "why": "The Engineer used the idea that sounds get louder as you get closer, then tested each passage. That's a real experiment!" },
-        { "id": "c2b-2", "subject": "reading", "skill": "vocab-in-context", "difficulty": 5, "prompt": "The crystals \"pulse together, dim and bright.\" Here, pulse means:", "choices": ["Beat like a heart in a steady rhythm", "Break into pieces", "Float in the air", "Change color to red"], "answer": 0, "why": "\"Dim and bright, dim and bright, in perfect time\" describes a steady rhythm, like a heartbeat." },
-        { "id": "c2b-3", "subject": "reading", "skill": "inference", "difficulty": 6, "prompt": "Why does the scene suggest someone left the cavern in a hurry?", "choices": ["The crystals were turned off", "Tools and parts were left scattered beside an unfinished repair", "The table was knocked over", "The tunnel was blocked"], "answer": 1, "why": "Someone careful wouldn't leave gears and springs lying around next to a broken disk. Leaving mid-repair suggests rushing." }
+        {
+          "id": "c2b-1",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 5,
+          "prompt": "How did the Engineer decide which passage to take?",
+          "choices": [
+            "By guessing",
+            "By testing which passage made the signal loudest",
+            "By following the crystals",
+            "By asking Dr. Okafor to choose"
+          ],
+          "answer": 1,
+          "why": "The Engineer used the idea that sounds get louder as you get closer, then tested each passage. That's a real experiment!"
+        },
+        {
+          "id": "c2b-2",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 5,
+          "prompt": "The crystals \"pulse together, dim and bright.\" Here, pulse means:",
+          "choices": [
+            "Beat like a heart in a steady rhythm",
+            "Break into pieces",
+            "Float in the air",
+            "Change color to red"
+          ],
+          "answer": 0,
+          "why": "\"Dim and bright, dim and bright, in perfect time\" describes a steady rhythm, like a heartbeat."
+        },
+        {
+          "id": "c2b-3",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 6,
+          "prompt": "Why does the scene suggest someone left the cavern in a hurry?",
+          "choices": [
+            "The crystals were turned off",
+            "Tools and parts were left scattered beside an unfinished repair",
+            "The table was knocked over",
+            "The tunnel was blocked"
+          ],
+          "answer": 1,
+          "why": "Someone careful wouldn't leave gears and springs lying around next to a broken disk. Leaving mid-repair suggests rushing."
+        }
       ],
-      "patch": "patch-explorer"
+      "patch": "patch-explorer",
+      "next": "ch3"
+    },
+    "ch3": {
+      "number": 3,
+      "title": "Night Visitor",
+      "beats": [
+        "That night, {rover} rests where you left it, far from the base, its battery slowly charging. At 2:13 a.m. an alarm on your desk starts beeping. Motion detected. You stumble out of bed and squint at the screen. The night camera shows everything in ghostly gray-green. Something is standing on {rover}'s front wheel. Something small. And it is looking straight into the camera.",
+        "It is about the size of a cat, made of dull copper metal. It has six thin legs, which explains the dotted tracks, and two arms that end in four-fingered hands. Its head is a smooth dome with a single blue light in the middle. The light blinks: long, long, short. Hum, hum, click. It is the signal. This little machine has been calling all along.",
+        "Your heart is pounding, but you have an idea. You switch on {rover}'s status light and blink it back: long, long, short. The visitor freezes. Then it blinks the same pattern again, slower, as if checking. Dr. Okafor appears behind you in her bathrobe, holding two mugs of cocoa. She nearly drops them both. \"It's copying you,\" she whispers. \"It wants to talk.\"",
+        "For an hour you trade patterns. Then the visitor tries something new. Two blinks. Three blinks. Five. Seven. Eleven. Dr. Okafor grabs your arm. \"Those are prime numbers! Numbers that can only be divided evenly by one and themselves.\" She grins. \"Nature doesn't blink in primes. Only a thinking mind does. It's telling us it is intelligent, and it's checking whether we are.\"",
+        "You blink back the next prime: thirteen. The visitor's light flashes bright blue three times, which you are almost sure means yes. Then it opens a small compartment on its back and lays something on {rover}'s deck: a shard of blue crystal, glowing softly, just like the symbols on the disks. It points one copper hand toward the dark mountains in the north.",
+        "Then, quick as a spider, it skitters away into the night. \"Skitter,\" you say. \"That's its name.\" In the morning you study the crystal through {rover}'s camera. Inside it, tiny lines of light form a map of the land around the base. Most of the lines glow calm blue. But in the far north, one symbol is flashing red, over and over, like an alarm."
+      ],
+      "missions": [
+        "Sharpen {rover}'s night camera for whatever comes back after dark.",
+        "Tune {rover}'s status light so you can talk in patterns.",
+        "Power up {rover}'s scanner to read the crystal map."
+      ],
+      "dinner": [
+        "If a visitor from another world couldn't speak your language, how would you say hello?",
+        "Why are prime numbers a clever way to show you're intelligent?",
+        "What do you think the flashing red symbol is warning about?"
+      ],
+      "checks": [
+        {
+          "id": "c3-1",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 5,
+          "prompt": "Why does Dr. Okafor say \"It wants to talk\"?",
+          "choices": [
+            "The visitor made a beeping noise",
+            "The visitor copied the pattern you blinked",
+            "The visitor wrote a message in the dust",
+            "The visitor waved its hands"
+          ],
+          "answer": 1,
+          "why": "Copying your pattern back is a way of answering, so Dr. Okafor guesses it is trying to communicate."
+        },
+        {
+          "id": "c3-2",
+          "subject": "reading",
+          "skill": "detail",
+          "difficulty": 6,
+          "prompt": "Why does blinking prime numbers show the visitor is intelligent?",
+          "choices": [
+            "Prime numbers are the biggest numbers",
+            "Nature doesn't make prime-number patterns, so a thinking mind must be sending them",
+            "Prime numbers are easy to blink",
+            "Only robots know prime numbers"
+          ],
+          "answer": 1,
+          "why": "Dr. Okafor says \"Nature doesn't blink in primes. Only a thinking mind does.\" A pattern like 2, 3, 5, 7, 11 doesn't happen by accident."
+        },
+        {
+          "id": "c3-3",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 5,
+          "prompt": "Skitter \"opens a small compartment on its back.\" A compartment is:",
+          "choices": [
+            "A kind of light",
+            "A small space for storing things",
+            "A type of leg",
+            "A loud alarm"
+          ],
+          "answer": 1,
+          "why": "Skitter opens it and takes out a crystal, so it must be a little storage space."
+        }
+      ],
+      "next": "ch4"
+    },
+    "ch4": {
+      "number": 4,
+      "title": "The Scout",
+      "beats": [
+        "The crystal map shows a path north to a tower of rock that Dr. Okafor names the Spire. But between the base and the Spire lie the Shattered Fields: miles of cracks, boulders and dead ends. \"{rover} could wander in there for weeks,\" she says. \"We need eyes in the sky.\" She disappears into the storeroom and wheels back a dusty crate. Stenciled on the side is one word: DART.",
+        "Inside is a small drone with four rotors and a camera nose. \"Flying on Mars is tricky,\" Dr. Okafor explains. \"The air here is about one hundred times thinner than on Earth, so there's very little for the blades to push against. Dart's rotors have to spin thousands of times a minute, like Ingenuity, the real helicopter NASA flew on Mars.\" She hands you the controller. \"Ready, pilot?\"",
+        "Dart lifts off {rover}'s back, wobbles, and dips sideways. You yank the stick, and it swings the other way even worse. \"Small taps,\" Dr. Okafor says calmly. \"Tiny corrections, not big jerks.\" You try again: tap, wait, tap. Slowly Dart steadies and climbs. Then the camera view opens up, and you gasp. From above, the Shattered Fields aren't a mess at all. You can see every path.",
+        "You guide Dart over the maze, marking a safe route for {rover}. Then you spot Skitter's dotted tracks, heading north. Beside them runs a second set of tracks, and these are enormous: wide grooved treads, deep enough to stand in, gouged straight through the rock. They look fresh. \"Those aren't Skitter's,\" you say slowly. \"And they definitely aren't ours.\"",
+        "Dart's battery is draining fast. Flights on Mars are short, so you bring it back to land on {rover}. While it recharges, you check the crystal map and feel a chill. The red symbol has moved. It is creeping north, following the giant tracks. \"Whatever made those tracks,\" Dr. Okafor says quietly, \"is heading for the Spire too. And it's moving fast.\"",
+        "Dart's map shows two ways to the Spire. The Narrow Pass is a short slot between two cliffs: quick, but so tight that one wrong turn could wedge {rover} in for good. The Dune Sea is a long loop over rolling sand: slower, but wide open, so Dart can fly ahead safely. Every hour counts. Dr. Okafor looks at you. \"Your call, Engineer.\""
+      ],
+      "missions": [
+        "Build a docking clamp so Dart can ride on {rover}'s back.",
+        "Calibrate Dart's rotors for the thin Martian air.",
+        "Charge both batteries for the journey north."
+      ],
+      "dinner": [
+        "Why is a maze so much easier to solve when you look at it from above?",
+        "Why is flying harder when the air is thinner? Have you ever felt air push back on you?",
+        "Narrow Pass or Dune Sea: which did you pick, and what risk did you think about?"
+      ],
+      "checks": [
+        {
+          "id": "c4-1",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 5,
+          "prompt": "What does Dr. Okafor mean by \"We need eyes in the sky\"?",
+          "choices": [
+            "They need a telescope to look at stars",
+            "They need something that can see the maze from above",
+            "They need to wait for daylight",
+            "They need more cameras on {rover}"
+          ],
+          "answer": 1,
+          "why": "A flying drone can see the whole maze from high up, which is exactly what Dart does next."
+        },
+        {
+          "id": "c4-2",
+          "subject": "reading",
+          "skill": "detail",
+          "difficulty": 6,
+          "prompt": "Why must Dart's rotors spin so fast on Mars?",
+          "choices": [
+            "Dart is very heavy",
+            "The air is so thin there is little to push against",
+            "Mars spins faster than Earth",
+            "The wind is always strong"
+          ],
+          "answer": 1,
+          "why": "The air on Mars is about one hundred times thinner, so the blades must spin very fast to push enough air to fly."
+        },
+        {
+          "id": "c4-3",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 6,
+          "prompt": "Why does the moving red symbol give the Engineer a chill?",
+          "choices": [
+            "The map is broken",
+            "Something big and unknown is heading to the same place they are",
+            "Dart's battery is low",
+            "Skitter has disappeared"
+          ],
+          "answer": 1,
+          "why": "The red warning is following the giant tracks toward the Spire, where they are going too. That means a race against something unknown."
+        }
+      ],
+      "choice": {
+        "prompt": "Which way to the Spire?",
+        "options": [
+          {
+            "id": "pass",
+            "label": "The Narrow Pass",
+            "blurb": "Short and fast, but tight between two cliffs.",
+            "next": "ch5-pass",
+            "icon": "⛰️"
+          },
+          {
+            "id": "dunes",
+            "label": "The Dune Sea",
+            "blurb": "Long and slow, but wide open for Dart to scout.",
+            "next": "ch5-dunes",
+            "icon": "🏜️"
+          }
+        ]
+      },
+      "patch": "drone"
+    },
+    "ch5-pass": {
+      "number": 5,
+      "title": "The Narrow Pass",
+      "beats": [
+        "The pass is barely wider than {rover}. Its wheels nearly scrape both walls as it creeps forward. Dart flies ahead, beaming back pictures of the path. High above, huge slabs of rock lean out over the gap at strange angles. \"Those are precarious,\" Dr. Okafor warns, \"balanced so badly that one good bump could bring them down. Gentle driving, please.\"",
+        "Halfway through, a boulder blocks the way, jammed between the walls. Too big to push and too tall to climb. Your stomach sinks. Then Dart spots a crack on the left side and measures it with its laser: 1.4 meters wide. You check {rover}'s width: 1.2 meters. \"Twenty centimeters to spare,\" you breathe. \"Ten on each side.\" You inch {rover} through without a single scrape.",
+        "The crack opens into a hidden hallway, and its walls are covered in carvings: the same symbols as the disks, plus pictures. Little six-legged builders stack crystals into towers. A gigantic machine with treads digs into a mountain. Picture after picture, like a comic carved in stone. In the very last one, the gigantic machine is attacking a tall spire, and the little builders are running away.",
+        "A deep rumble shakes the hallway, and dust rains down. You send Dart straight up and over the cliff. On the other side, grinding along the valley floor, is the machine from the carvings. It is as tall as a house, with rows of scoops that chew through solid rock. It has no windows and no driver. Its symbols glow angry red. It is heading north.",
+        "{rover} rolls out of the pass just behind the Digger, which is what you decide to call it. On a flat rock, a dozen small figures are waiting. Skitter is in front. The builders point at the Digger, then at the Spire, their lights flashing red, fast and frantic. \"They're scared of it,\" you say. \"They're not chasing it to help it. They're trying to stop it.\"",
+        "Skitter scrambles onto {rover}'s deck and presses the crystal shard into a slot on its own chest. Its whole body lights up, and it projects a picture into the air: the Spire, with a giant glowing disk at the very top. Then the Digger appears, clawing at the base of the tower. Then the disk goes dark. Skitter blinks one last message: tomorrow night."
+      ],
+      "missions": [
+        "Tighten {rover}'s steering for a squeeze between the cliffs.",
+        "Teach Dart's laser to measure gaps.",
+        "Get {rover} ready to keep up with the Digger."
+      ],
+      "dinner": [
+        "What does \"precarious\" mean? Can you think of something precarious in our house?",
+        "If a road is 1.4 meters wide and a rover is 1.2 meters wide, how much room is there on each side?",
+        "Why do you think a machine would keep digging when no one is driving it?"
+      ],
+      "checks": [
+        {
+          "id": "c5a-1",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 6,
+          "prompt": "The slabs of rock were \"precarious.\" What does precarious mean?",
+          "choices": [
+            "Very heavy",
+            "Balanced badly, so they could fall easily",
+            "Made of crystal",
+            "Very old"
+          ],
+          "answer": 1,
+          "why": "Dr. Okafor explains it right after: balanced so badly that one good bump could bring them down."
+        },
+        {
+          "id": "c5a-2",
+          "subject": "reading",
+          "skill": "detail",
+          "difficulty": 6,
+          "prompt": "How did the Engineer know {rover} could fit through the crack?",
+          "choices": [
+            "Skitter said so",
+            "By comparing the crack's width to {rover}'s width",
+            "By trying and hoping",
+            "Because the crack glowed blue"
+          ],
+          "answer": 1,
+          "why": "1.4 meters minus 1.2 meters leaves 20 centimeters, which is 10 on each side. Measuring first beats guessing!"
+        },
+        {
+          "id": "c5a-3",
+          "subject": "reading",
+          "skill": "main-idea",
+          "difficulty": 6,
+          "prompt": "What do the wall carvings mainly show?",
+          "choices": [
+            "A map of the Narrow Pass",
+            "The history of the builders and the dangerous digging machine",
+            "How to fly a drone",
+            "Pictures of Earth"
+          ],
+          "answer": 1,
+          "why": "The pictures tell a story: builders making towers, a giant machine digging, and finally the machine attacking the spire."
+        }
+      ],
+      "next": "ch6"
+    },
+    "ch5-dunes": {
+      "number": 5,
+      "title": "The Dune Sea",
+      "beats": [
+        "The Dune Sea looks like an ocean frozen in the middle of a storm, with waves of orange sand as tall as buildings. {rover}'s wheels sink and spin in the soft valleys. So you change strategy: drive along the crests, the sharp tops of the dunes, where the wind has packed the sand firm. Dart flies ahead, marking the hard ridges in green on your map.",
+        "In a valley between two dunes, Dart's camera catches something strange. The wind has uncovered a giant ring of stone, as wide as a soccer field. Tall pillars stand around its edge, and symbols are carved into the ground between them. \"It's not a building,\" Dr. Okafor murmurs, studying the pictures. \"Look at the pillars' shadows. I think it's a clock.\"",
+        "She's right. As the sun moves across the sky, the pillars' shadows slide from symbol to symbol, like a giant sundial. \"A day on Mars is called a sol,\" Dr. Okafor says. \"It lasts about twenty-four hours and thirty-nine minutes.\" You count the symbols and trace the shadows. One symbol matches the flashing red one on the crystal map. The shadow will reach it tomorrow at sunset. \"It's a countdown,\" you whisper.",
+        "Suddenly the sky to the west turns brown. A dust storm is rolling in like a wall. Dart can't fly in that, so you land it fast and park {rover} behind the thickest pillar. The world goes dark and roaring. Then, through the swirling dust, a shape bigger than a house rumbles past: a machine with treads and rows of scoops, its symbols glowing angry red. It is heading north.",
+        "When the storm finally passes, the sand around the ring begins to move. A dozen small copper figures dig themselves out: builders who were hiding from the storm, or from the machine. Skitter is in front. They point at the giant tracks, then toward the Spire, their lights flashing red, fast and frantic. \"They're scared of it,\" you say. \"They're trying to stop it.\"",
+        "Skitter scrambles onto {rover}'s deck and presses the crystal shard into a slot on its own chest. Its body lights up, and it projects a picture into the air: the Spire, with a giant glowing disk at its top. Then the machine, which you name the Digger, appears and claws at the tower's base. Then the disk goes dark. Skitter blinks one last message: tomorrow night."
+      ],
+      "missions": [
+        "Tune {rover}'s wheels to grip on sand ridges.",
+        "Weatherproof Dart against flying dust.",
+        "Get {rover} ready to keep up with the Digger."
+      ],
+      "dinner": [
+        "Why is the sand firmer on top of a dune than in the valleys?",
+        "How could shadows be used to tell time? Could we make a sundial outside?",
+        "Why do you think the builders hid under the sand?"
+      ],
+      "checks": [
+        {
+          "id": "c5b-1",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 5,
+          "prompt": "{rover} drives along the dune \"crests.\" A crest is:",
+          "choices": [
+            "The sharp top of a dune",
+            "A deep valley",
+            "A pile of rocks",
+            "A kind of storm"
+          ],
+          "answer": 0,
+          "why": "The story explains it right away: the crests are the sharp tops of the dunes, where the sand is packed firm."
+        },
+        {
+          "id": "c5b-2",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 6,
+          "prompt": "How did Dr. Okafor figure out the stone ring was a clock?",
+          "choices": [
+            "It made a ticking sound",
+            "The pillars' shadows moved from symbol to symbol as the sun moved",
+            "Skitter told her",
+            "It had numbers on it"
+          ],
+          "answer": 1,
+          "why": "Moving shadows that point to different marks are exactly how a sundial tells time."
+        },
+        {
+          "id": "c5b-3",
+          "subject": "reading",
+          "skill": "detail",
+          "difficulty": 6,
+          "prompt": "Why does the Engineer call the ring \"a countdown\"?",
+          "choices": [
+            "The shadow will reach the red warning symbol tomorrow at sunset",
+            "The ring is falling apart",
+            "The storm is about to end",
+            "Dart's battery is running out"
+          ],
+          "answer": 0,
+          "why": "The shadow is moving toward the same red symbol as the crystal map, and it gets there tomorrow at sunset, so time is running out."
+        }
+      ],
+      "next": "ch6"
+    },
+    "ch6": {
+      "number": 6,
+      "title": "The Builders' Workshop",
+      "beats": [
+        "Skitter leads {rover} to a crack between two boulders that turns out to be a doorway. Inside is an underground workshop, glowing blue. Tools hang on the walls. Half-built machines sit on workbenches: gears, springs, copper arms, crystals of every size. Small builders hurry everywhere, fixing and testing things. You stare. \"They're not monsters or aliens from a movie,\" you whisper. \"They're engineers. Just like us.\"",
+        "Skitter projects their history onto the wall. Long ago, the builders made the great disk on top of the Spire. It gathers sunlight and sends power to all the small disks across the land, and the small disks keep the builders' underground homes warm and bright. The disks form a network: if the great disk goes dark, every disk connected to it goes dark too.",
+        "Next comes the Digger. The builders made it ages ago to mine crystals. But one day its control system broke, and now it digs toward the strongest crystal energy it can sense, which is the great disk. The cracked disks you found were damaged by its digging. Suddenly you understand. \"The hum-hum-click,\" you say. \"It was never a hello. It was a call for help.\"",
+        "\"Why can't they just tell the Digger to stop?\" you ask. Skitter shows you: on top of the Digger, under a hatch, is a receiver, a part that listens for commands. It is clogged solid with red dust, so the Digger can't hear anything. If someone cleaned it, the builders could send the stop signal. But the hatch is six meters up, on a machine that never stops moving.",
+        "{rover} can't climb the Digger. Dart can fly up there, but it has no hands to open the hatch. Skitter has hands, but it can't fly. You look from Dart to Skitter, and an idea clicks. \"What if Dart carries Skitter?\" You do the math. Dart can lift two kilograms. Skitter weighs 1.5, and a brush adds 0.3. That makes 1.8 kilograms. Just under the limit. Barely.",
+        "The practice flight is a disaster. Dart lifts Skitter on a long cord, and Skitter swings underneath like a pendulum, wider and wider, until both of them crash into a pile of gears. Nobody is hurt, and Skitter blinks a pattern that looks a lot like laughing. Then the floor trembles. The Digger is close now. It will reach the Spire at sunset, and you still have to stop that swing."
+      ],
+      "missions": [
+        "Upgrade {rover}'s lights for the underground workshop.",
+        "Run a weight check on Dart's lifting power.",
+        "Design a better way for Dart to carry Skitter."
+      ],
+      "dinner": [
+        "What would you build if you had a workshop like the builders'?",
+        "Why might the hum-hum-click have been a call for help? Have you ever misunderstood a message?",
+        "How could you stop something from swinging when a drone carries it? Can you test it with string and a toy?"
+      ],
+      "checks": [
+        {
+          "id": "c6-1",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 6,
+          "prompt": "Why does the Engineer decide the signal was a call for help?",
+          "choices": [
+            "Skitter said the word \"help\"",
+            "The Digger was damaging the disks, so the builders needed someone to stop it",
+            "The signal got louder",
+            "Dr. Okafor read it in a book"
+          ],
+          "answer": 1,
+          "why": "Once the Engineer learns the Digger is breaking the disks the builders depend on, the repeating signal makes sense as a call for help."
+        },
+        {
+          "id": "c6-2",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 6,
+          "prompt": "\"The disks form a network.\" In this story, a network is:",
+          "choices": [
+            "A fishing net",
+            "A group of connected things that depend on each other",
+            "A single giant disk",
+            "A kind of map"
+          ],
+          "answer": 1,
+          "why": "The story explains that if the great disk goes dark, every disk connected to it goes dark too. They're all linked."
+        },
+        {
+          "id": "c6-3",
+          "subject": "math",
+          "skill": "word-problems",
+          "difficulty": 6,
+          "prompt": "Dart can lift 2 kg. Skitter weighs 1.5 kg and the brush weighs 0.3 kg. Why is the plan only \"barely\" safe?",
+          "choices": [
+            "The total, 1.8 kg, is just under the 2 kg limit",
+            "The total is exactly 2 kg",
+            "The total is over the limit",
+            "Skitter is lighter than the brush"
+          ],
+          "answer": 0,
+          "why": "1.5 + 0.3 = 1.8 kg. That leaves only 0.2 kg to spare under Dart's 2 kg limit."
+        }
+      ],
+      "next": "ch7"
+    },
+    "ch7": {
+      "number": 7,
+      "title": "Countdown at the Spire",
+      "beats": [
+        "You sketch ideas until your eyes ache. A long cord lets Skitter swing like a pendulum. But what if the connection were short and wide? You remember carrying a backpack: one strap and it slides around, two straps and it stays put. So you design a harness with four short straps, one to each corner of Dart. Next test flight, Skitter hangs steady as a stone. The builders flash blue.",
+        "At sunset you reach the Spire. It twists up from the plain like a corkscrew of dark rock, taller than a skyscraper. At the very top, the great disk glows faintly. And at the bottom is the Digger, its scoops biting into the tower's base. Every bite sends a shudder all the way up. Pebbles rain down. There is no more time for practice.",
+        "Dart lifts off with Skitter in the harness. Dust from the Digger swirls around them, and the wind pushes Dart sideways. You remember your first flight: small taps, tiny corrections. Tap. Wait. Tap. Dart drifts over the Digger's back, which heaves and lurches like a ship in a storm. You wait for a calm moment, then drop. Thump. Skitter clamps on with all six legs.",
+        "Skitter pries open the hatch. Inside, the receiver is caked with red dust, thick as frosting. Skitter scrubs with the brush, fast and careful. On your screen, Dart's battery warning flashes: fifteen percent. The Digger lurches, and Skitter slides toward the edge, then grabs a bolt and holds on. Scrub, scrub, scrub. Finally the receiver gleams. Skitter blinks blue: done.",
+        "Down below, the builders blink the stop command all together, a bright wave of light. The Digger shudders, and its scoops slow down. Then they speed up again. It isn't working! Skitter leans into the hatch and finds the reason. Next to the receiver sits the Digger's control crystal, and it is cracked straight through. Without a working crystal, the Digger can hear the command, but it can't understand it.",
+        "There is only one whole crystal anywhere near here, and it is in the great disk at the top of the Spire. That is two hundred meters straight up, through wind and falling rock. Dart has fifteen percent battery left. Skitter climbs back into the harness and looks up at the tower, then at Dart's camera, at you. The Spire groans. \"Okay,\" you say. \"We need a plan. Fast.\""
+      ],
+      "missions": [
+        "Test the new four-strap harness.",
+        "Shield {rover} from falling rocks at the Spire.",
+        "Squeeze every bit of power out of Dart's battery."
+      ],
+      "dinner": [
+        "Why does a short, wide harness swing less than a long cord?",
+        "When something goes wrong at the last minute, what helps you stay calm and think?",
+        "How would you get Dart to the top of the Spire with only fifteen percent battery?"
+      ],
+      "checks": [
+        {
+          "id": "c7-1",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 6,
+          "prompt": "Why does the Engineer think about carrying a backpack?",
+          "choices": [
+            "To pack snacks for the trip",
+            "Because two straps hold a load steadier than one, which helps fix the swinging",
+            "Because Skitter wants a backpack",
+            "To carry spare batteries"
+          ],
+          "answer": 1,
+          "why": "One strap lets a backpack slide around, and two hold it steady. The same idea leads to the four-strap harness."
+        },
+        {
+          "id": "c7-2",
+          "subject": "reading",
+          "skill": "detail",
+          "difficulty": 6,
+          "prompt": "Why doesn't the Digger stop after the receiver is cleaned?",
+          "choices": [
+            "The builders sent the wrong command",
+            "Its control crystal is cracked, so it can't understand the command",
+            "Its battery is dead",
+            "Dart was too slow"
+          ],
+          "answer": 1,
+          "why": "Skitter finds the cracked control crystal. The Digger can now hear the command, but it can't understand it."
+        },
+        {
+          "id": "c7-3",
+          "subject": "reading",
+          "skill": "vocab-in-context",
+          "difficulty": 6,
+          "prompt": "The Digger \"heaves and lurches like a ship in a storm.\" Lurches means:",
+          "choices": [
+            "Moves suddenly and unsteadily",
+            "Stays perfectly still",
+            "Glows brightly",
+            "Gets smaller"
+          ],
+          "answer": 0,
+          "why": "Comparing it to a ship in a storm tells you the movement is sudden, jerky and hard to balance on."
+        }
+      ],
+      "next": "ch8"
+    },
+    "ch8": {
+      "number": 8,
+      "title": "The Great Disk",
+      "beats": [
+        "You think fast. Climbing burns about one percent of Dart's battery for every ten meters. Two hundred meters would need twenty percent, and Dart only has fifteen. But a path spirals up around the outside of the Spire. \"If {rover} drives Dart halfway up,\" you say, \"Dart only has to climb one hundred meters. That's ten percent.\" Dr. Okafor nods. \"Then go. Now.\"",
+        "Dart lands on {rover}'s back with Skitter still in the harness, and {rover} starts up the spiral path. It is steep and crumbly. Every time the Digger bites the tower, the whole path shakes and {rover}'s wheels slip. You keep your speed low and steady. Fifty meters. Eighty. At one hundred meters, the path ends in a crumbling ledge. This is as far as {rover} can go.",
+        "Dart launches. It climbs through whipping wind, past the Spire's twisting stone, battery ticking down: twelve percent, nine, six. Then it rises over the top, and you gasp. The great disk is enormous and cracked around its edges, but its center still glows. Around it, small crystals grow from the rock like flowers. Skitter reaches out and carefully picks one.",
+        "Going down takes far less power than going up. Dart drops toward the Digger, battery at four percent and beeping wildly. Three percent. You line Dart up over the open hatch. Two percent. Thump. Skitter scrambles to the control slot, pulls out the cracked crystal and slides the new one in. Down below, the builders blink the stop command once more, all together.",
+        "The Digger shudders. Its scoops slow, slower, and then stop. Silence. The red symbols on its sides flicker and turn blue. At the top of the Spire, the great disk brightens. Then, across the dark plain, small disks light up blue one after another, like a string of lights switching on. The builders flash every color they have. Dr. Okafor wipes her eyes. \"First contact,\" she says, \"and we fixed something together.\"",
+        "That night, Skitter comes to the base. It places something in your hand: a copper badge carved with a symbol you now know means engineer. You pin it to {rover}. Then your speaker crackles with a new signal, not hum-hum-click but something faster. It is coming from the great disk, aimed up at Phobos, one of Mars's moons. And something on Phobos is answering. End of Season 1."
+      ],
+      "missions": [
+        "Calculate the climb so Dart's battery lasts.",
+        "Give {rover} extra grip for the spiral path up the Spire.",
+        "Final mission: power up everything for the great disk."
+      ],
+      "dinner": [
+        "If climbing ten meters uses one percent of the battery, how much would climbing fifty meters use?",
+        "Which was harder for the team, the math or staying calm? Why?",
+        "What do you think is on Phobos, and who is answering the signal?"
+      ],
+      "checks": [
+        {
+          "id": "c8-1",
+          "subject": "math",
+          "skill": "word-problems",
+          "difficulty": 6,
+          "prompt": "Climbing uses 1% of Dart's battery for every 10 meters. Why did driving {rover} up 100 meters first solve the problem?",
+          "choices": [
+            "Dart then only had to climb 100 meters, needing 10%, and it had 15%",
+            "Dart's battery recharged on the way up",
+            "The air was thicker near the top",
+            "{rover} could reach the very top"
+          ],
+          "answer": 0,
+          "why": "200 meters would need 20%, more than Dart's 15%. Starting halfway up cuts the climb to 100 meters, which needs only 10%."
+        },
+        {
+          "id": "c8-2",
+          "subject": "reading",
+          "skill": "inference",
+          "difficulty": 6,
+          "prompt": "What do the small disks lighting up across the plain show?",
+          "choices": [
+            "A new storm is coming",
+            "The network has power again because the great disk is safe",
+            "The Digger is starting again",
+            "Night has ended"
+          ],
+          "answer": 1,
+          "why": "Back in Chapter 6 you learned the great disk powers all the small disks. When it brightens, the whole network lights up again."
+        },
+        {
+          "id": "c8-3",
+          "subject": "reading",
+          "skill": "main-idea",
+          "difficulty": 6,
+          "prompt": "Which sentence best states the lesson of Season 1?",
+          "choices": [
+            "Machines are dangerous",
+            "Working together and thinking carefully can solve even huge problems",
+            "You should never fly a drone",
+            "Mars is too far away to explore"
+          ],
+          "answer": 1,
+          "why": "No one could stop the Digger alone. {rover}, Dart, Skitter, the builders and the Engineer each did their part, and planning carefully made it work."
+        }
+      ],
+      "patch": "patch-engineer"
     }
   }
 }

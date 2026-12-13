@@ -45,8 +45,9 @@ export function needsChoice(story: Story, p: StoryProgress): boolean {
 export function markChecksDone(story: Story, p: StoryProgress): StoryProgress {
   const next = { ...p, checksDone: [...new Set([...p.checksDone, p.chapterId])] };
   const ch = story.chapters[p.chapterId];
-  if (!ch.choice) return { ...next, waitingForChapter: true };
-  return next;
+  if (ch.choice) return next;
+  if (ch.next && story.chapters[ch.next]) return { ...next, chapterId: ch.next, beat: 0 };
+  return { ...next, waitingForChapter: true };
 }
 
 export function makeChoice(story: Story, p: StoryProgress, optionId: string): StoryProgress {
@@ -56,6 +57,20 @@ export function makeChoice(story: Story, p: StoryProgress, optionId: string): St
   const choices = { ...p.choices, [p.chapterId]: optionId };
   if (!story.chapters[opt.next]) return { ...p, choices, waitingForChapter: true };
   return { ...p, choices, chapterId: opt.next, beat: 0 };
+}
+
+/**
+ * A saved game that ran out of story waits at the end of a chapter. When new chapters ship,
+ * move it on to the next one (following the choice it already made, if any).
+ */
+export function resumeIfNewContent(story: Story, p: StoryProgress): StoryProgress {
+  if (!p.waitingForChapter) return p;
+  const ch = story.chapters[p.chapterId];
+  if (!ch) return p;
+  const chosen = p.choices[p.chapterId];
+  const target = ch.choice ? ch.choice.options.find((o) => o.id === chosen)?.next : ch.next;
+  if (!target || !story.chapters[target]) return p;
+  return { ...p, chapterId: target, beat: 0, waitingForChapter: false };
 }
 
 /** Pick the mission text and dinner prompt for this chapter position (one per two-beat session). */

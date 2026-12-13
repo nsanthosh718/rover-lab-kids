@@ -96,6 +96,25 @@ export function Rover({ color, parts, mood = 'idle', highlight = null, size = 32
           </g>
         )}
 
+        {has('patch-engineer') && (
+          <g className={pop('patch-engineer')}>
+            <circle cx="122" cy="100" r="10" fill="#b8733a" stroke="#ffd23f" strokeWidth="2" />
+            <path d="M117 104 l5 -9 l5 9 M119 101 h6" stroke="#0d1220" strokeWidth="2" fill="none" strokeLinecap="round" />
+          </g>
+        )}
+        {has('drone') && (
+          <g className={pop('drone')}>
+            <g className="drone-hover">
+              <line x1="4" y1="18" x2="40" y2="18" stroke="#c9d2e8" strokeWidth="3" strokeLinecap="round" />
+              <ellipse cx="6" cy="14" rx="9" ry="2.5" fill="#7ef0ff" opacity="0.7" className="rotor" />
+              <ellipse cx="38" cy="14" rx="9" ry="2.5" fill="#7ef0ff" opacity="0.7" className="rotor" />
+              <line x1="6" y1="14" x2="6" y2="18" stroke="#c9d2e8" strokeWidth="2" />
+              <line x1="38" y1="14" x2="38" y2="18" stroke="#c9d2e8" strokeWidth="2" />
+              <rect x="13" y="17" width="18" height="10" rx="4" fill={light} stroke={dark} strokeWidth="2" />
+              <circle cx="27" cy="23" r="2.5" fill="#0d1220" />
+            </g>
+          </g>
+        )}
         {has('lights') && (
           <g className={pop('lights')}>
             <path d="M198 104 L238 92 L238 122 Z" fill="#ffd23f" opacity="0.18" />

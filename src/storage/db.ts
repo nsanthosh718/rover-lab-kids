@@ -1,6 +1,8 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { Attempt, Profile, SessionRecord } from '../types';
 import { newProfile } from './profile';
+import { resumeIfNewContent } from '../engine/story';
+import { story } from '../content';
 
 interface RoverDB extends DBSchema {
   kv: { key: string; value: unknown };
@@ -35,7 +37,13 @@ export async function loadProfile(): Promise<Profile> {
   if (!p) return newProfile();
   // Fill any fields added since this profile was saved.
   const base = newProfile();
-  return { ...base, ...p, settings: { ...base.settings, ...p.settings }, levels: { ...base.levels, ...p.levels } };
+  return {
+    ...base,
+    ...p,
+    settings: { ...base.settings, ...p.settings },
+    levels: { ...base.levels, ...p.levels },
+    story: resumeIfNewContent(story, p.story),
+  };
 }
 
 export async function saveProfile(p: Profile): Promise<void> {

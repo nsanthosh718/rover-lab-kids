@@ -342,7 +342,7 @@ export function Session({ profile, mode, customItems, onCommit, onExit }: Props)
                     void finish(makeChoice(story, storyP, o.id), checkAttempts, newPatch);
                   }}
                 >
-                  <span className="choice-icon">{o.id === 'canyon' ? '🏜️' : '🕳️'}</span>
+                  <span className="choice-icon">{o.icon ?? '🧭'}</span>
                   <strong>{o.label}</strong>
                   <small>{o.blurb}</small>
                 </button>
@@ -522,7 +522,7 @@ function MissionChecks({
             ...atts,
             {
               itemId: item.id,
-              subject: 'reading' as const,
+              subject: item.subject,
               skill: item.skill,
               correct,
               chosen,
@@ -530,7 +530,7 @@ function MissionChecks({
               day: dayKey(now),
               sessionId,
               source: 'mission-check' as const,
-            },
+            } satisfies Attempt,
           ];
           setAtts(all);
           if (i + 1 < ch.checks.length) setI(i + 1);

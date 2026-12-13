@@ -112,7 +112,7 @@ In the story, the rover gets a companion **scout drone** that flies ahead to map
 2. **M2: Adaptive engine.** Skill tree, mastery scoring, spaced repetition, error log.
 3. **M3: Build challenges.** 3 puzzle types, 20 levels. Drone grid puzzles (2c) are added as an extra puzzle type here.
 4. **M4: AI layer.** Proxy, item generation with validation, explain-back evaluation.
-5. **M5: Story + rewards.** 8 chapters, parts, weekly boss. The scout drone joins the story here, with its parts and the drone build and flight-log cards.
+5. **M5: Story + rewards.** 8 chapters, parts, weekly boss. *(Mars Season 1's 8 chapters were written early, before M2; the weekly boss and more parts remain.)* The scout drone joins the story here, with its parts and the drone build and flight-log cards.
 6. **M6: Parent dashboard + weekly summary.**
 7. **M7: Polish + pilot.** Two weeks of real use, then adjust.
 

@@ -39,6 +39,8 @@ export function validateStory(story: Story): string[] {
     if (ch.checks.length < 2 || ch.checks.length > 3) p.push(`${id}: needs 2-3 mission checks`);
     ch.checks.forEach((c) => p.push(...validateItem(c)));
     for (const o of ch.choice?.options ?? []) if (!story.chapters[o.next]) p.push(`${id}: choice ${o.id} -> missing ${o.next}`);
+    if (ch.choice && ch.next) p.push(`${id}: has both a choice and next`);
+    if (ch.next && !story.chapters[ch.next]) p.push(`${id}: next -> missing ${ch.next}`);
   }
   return p;
 }

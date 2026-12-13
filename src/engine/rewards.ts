@@ -23,6 +23,8 @@ export const SESSION_PARTS: PartInfo[] = [
 export const PATCHES: PartInfo[] = [
   { id: 'patch-signal', name: 'Signal Hunter Patch', blurb: 'For finishing Chapter 1 mission checks.' },
   { id: 'patch-explorer', name: 'Deep Explorer Patch', blurb: 'For finishing Chapter 2 mission checks.' },
+  { id: 'drone', name: 'Dart the Scout Drone', blurb: 'Flies ahead to map the way. Joins you in Chapter 4.' },
+  { id: 'patch-engineer', name: "Skitter's Engineer Badge", blurb: 'A gift from the builders for finishing Season 1.' },
 ];
 
 export const ALL_PARTS = [...SESSION_PARTS, ...PATCHES];

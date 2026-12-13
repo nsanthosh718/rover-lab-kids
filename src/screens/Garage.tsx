@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Profile } from '../types';
 import { Rover } from '../components/Rover';
-import { ALL_PARTS } from '../engine/rewards';
+import { ALL_PARTS, PATCHES } from '../engine/rewards';
 import { RoverForm } from './Setup';
 
 interface Props {
@@ -47,7 +47,7 @@ export function Garage({ profile, onSave, onBack }: Props) {
                 {owned ? <Rover color={profile.rover.color} parts={[p.id]} mood="still" size={90} /> : <span>?</span>}
               </div>
               <strong>{owned ? p.name : 'Locked'}</strong>
-              <small>{owned ? p.blurb : p.id.startsWith('patch') ? 'Finish a chapter’s mission checks' : 'Complete a mission'}</small>
+              <small>{owned ? p.blurb : PATCHES.some((x) => x.id === p.id) ? 'Finish a story chapter’s mission checks' : 'Complete a mission'}</small>
             </div>
           );
         })}
