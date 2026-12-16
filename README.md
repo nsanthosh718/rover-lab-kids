@@ -52,8 +52,18 @@ npm run build      # production build into dist/
 npm run preview    # serve the production build
 ```
 
+### Deploying to Vercel
+The repo is ready for Vercel: `vercel.json` sets the build (`npm ci`, `npm run build`, output `dist/`) and the caching headers. The service worker and `index.html` are always revalidated, so updates reach the iPad, while hashed assets are cached for a year.
+
+1. Sign in at vercel.com with GitHub and choose **Add New → Project**.
+2. Import `rover-lab-kids`. Vercel reads the settings from `vercel.json`, so leave them as they are.
+3. Choose the branch to deploy. Production uses the repo's default branch, so either merge this work into it first or set **Settings → Git → Production Branch** to this branch.
+4. Click **Deploy**. Every push after that redeploys automatically.
+
+No environment variables are needed in M1. When the AI layer arrives (M4), the API key will go in Vercel's environment variables for a server-side function, never in the app code.
+
 ### Putting it on the iPad
-The service worker (offline mode and install) needs **HTTPS**. Deploy `dist/` to any static host, such as Cloudflare Pages, Netlify or GitHub Pages. Then open it in Safari on the iPad and choose **Share → Add to Home Screen**. After the first load it runs fully offline.
+Open the Vercel URL (it's HTTPS, which offline mode needs) in **Safari** on the iPad, then choose **Share → Add to Home Screen**. After the first load it runs fully offline, and it picks up new versions the next time it opens online.
 
 Notes for iPad:
 - **Voice explain-back:** the mic button only appears where the browser supports speech recognition. Support in iPad Safari varies, so typing is always available. The on-screen keyboard's dictation key also works.
